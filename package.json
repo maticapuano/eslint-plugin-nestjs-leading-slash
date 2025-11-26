@@ -1,0 +1,54 @@
+{
+  "name": "eslint-plugin-nestjs-leading-slash",
+  "version": "1.0.0",
+  "description": "ESLint plugin to enforce leading slash in NestJS route decorators",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --experimental-vm-modules tests/index.test.js",
+    "lint": "eslint src tests",
+    "prepublishOnly": "npm run lint && npm test"
+  },
+  "keywords": [
+    "eslint",
+    "eslint-plugin",
+    "nestjs",
+    "routes",
+    "leading-slash",
+    "decorators"
+  ],
+  "author": "Matias Capuano",
+  "license": "MIT",
+  "peerDependencies": {
+    "eslint": ">=8.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "@babel/core": "^7.23.0",
+    "@babel/eslint-parser": "^7.23.0",
+    "@babel/plugin-proposal-decorators": "^7.23.0",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/commit-analyzer": "^11.1.0",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/github": "^9.0.0",
+    "@semantic-release/npm": "^11.0.0",
+    "@semantic-release/release-notes-generator": "^12.1.0",
+    "semantic-release": "^22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maticapuano/eslint-plugin-nestjs-leading-slash.git"
+  },
+  "bugs": {
+    "url": "https://github.com/maticapuano/eslint-plugin-nestjs-leading-slash/issues"
+  },
+  "homepage": "https://github.com/maticapuano/eslint-plugin-nestjs-leading-slash"
+}
