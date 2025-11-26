@@ -58,7 +58,7 @@ function extractRoutePath(arg) {
  * @param {string} routePath - The current route without slash
  * @returns {Object|null} - The fix to apply or null if it cannot be applied
  */
-function createFix(fixer, argNode, routePath) {
+function createFix(fixer, argNode) {
   if (argNode.type === "Literal") {
     // For literals, we add the '/' right after the opening quote
     // range[0] is the position of the opening quote
